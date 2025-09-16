@@ -1,0 +1,2 @@
+# Welcome to the Swell wiki!
+Swell Engine is a suite of UE5 assets that processes audio data into visual effects. Inspired by the expressiveness of titles like Rhythm Heaven Fever and Hi-Fi Rush, its core purpose is to enable developers seeking to create audio-reactive simulations, whether games, music videos, or otherwise.
