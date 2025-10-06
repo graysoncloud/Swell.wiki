@@ -16,6 +16,7 @@ _To define tracks, we will be using the following terms:_
 .
 
 # Categories
+_Note that these categories aren't mutually exclusive. That said, tracks should belong to one more than the other._
 
 ### 1. Focal Point
 - **Definition**: Central characteristic element of the song
@@ -52,16 +53,27 @@ _To define tracks, we will be using the following terms:_
 
 ### 4. Rhythmic Foundation
 - **Definition**: Any element that drives the song's rhythm (tonal or not). Can overlap with Harmonic Foundation
-- **Examples**: Drum loops, percussion in general, piano / other tonal elements with a strong sense of rhythm
+- **Examples**: Base drum, piano / guitar / vocal chops / similar hybrid track that drives rhythm
 - **Presence**: Common, except for lulls 
 - **Dynamic Volatility**: Very High
 - **Onset Frequency**: Very High
 - **Onset Strength**: Very High
 - **Phrase Variability**: Low
-- **Frequency Occupancy**: Low - **LowMids
-- **Swell Implementation**: Visual should reinforce the rhythm of the song. Doesn't need to be flashy, but should be consistent and visible. Good place for camera effects.
+- **Frequency Occupancy**: Lows - **LowMids
+- **Swell Implementation**: Visual should visually establish rhythm of the song, recognizable even if the audio weren't playing. Doesn't need to be flashy, but should be consistent and visible. Good place for camera effects.
 
-### 5. Atmosphere & Texture
+### 5. Rhythmic Accent
+- **Definition**: Percussive elements that build off of the rhythmic foundation.
+- **Examples**: Hi-hats, toms, fills, risers, hybrid tracks like mentioned in previous section
+- **Presence**: Variable
+- **Dynamic Volatility**: Very High
+- **Onset Frequency**: Very High
+- **Onset Strength**: Very High
+- **Phrase Variability**: Medium - High
+- **Frequency Occupancy**: Mids - Highs
+- **Swell Implementation**: Similar to harmonic overlay- flashy but not so much that it dominates the focal element. High dynamic volatility means these elements will grab attention well, probably even better than harmonic overlay elements. Another good place for camera effects, especially the more attention-grabbing ones. Glitch / stutter effects would look cool here.
+
+### 6. Atmosphere & Texture
 - **Definition**: Adds space, depth, ambient texture
 - **Examples**: Anything ambient (pads, choir, reverb-y tracks), non-percussive SFX, drones
 - **Presence**: Variable (SFX are sparse, ambient tracks are more consistent)
