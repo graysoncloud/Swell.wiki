@@ -15,7 +15,7 @@ _To define tracks, we will be using the following terms:_
 - **Frequency Occupancy**: Which frequency ranges does this track occupy?
 .
 
-## Categories
+# Categories
 
 ### 1. Focal Point
 - **Definition**: Central characteristic element of the song
