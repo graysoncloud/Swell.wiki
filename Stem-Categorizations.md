@@ -26,12 +26,19 @@ _To define tracks, we will be using the following terms:_
 
 ### 1. Focal Point
 **Definition**: Central characteristic element of the song
+
 **Example**: N/A. Can be melodic, chordal, or rhythmic
+
 **Presence**: Nearly constant
+
 **Dynamic Volatility**: Frequent jumps from mid to high volume
+
 **Onset Frequency**: High
+
 **Onset Strength**: High
+
 **Phrase Variability**: Low
+
 **Frequency Occupancy**: Focused, mid–high
 
 ### 2. Harmonic Base
