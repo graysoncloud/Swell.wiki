@@ -20,7 +20,7 @@ To define tracks, we will be using the following terms:
 
 **Frequency Occupancy**: Which frequency ranges does this track occupy?
 
-
+.
 
 ## Categories
 
