@@ -25,51 +25,52 @@ _To define tracks, we will be using the following terms:_
 ## Categories
 
 ### 1. Focal Point
-- Definition: Central characteristic element of the song
-- Example: N/A. Can be melodic, chordal, or rhythmic
-- Presence: Nearly constant
-- Dynamic Volatility: Frequent jumps from mid to high volume
-- Onset Frequency: High
-- Onset Strength: High
-- Phrase Variability: Low
-- Frequency Occupancy: Focused, mid–high
+**Definition**: Central characteristic element of the song
+**Example**: N/A. Can be melodic, chordal, or rhythmic
+**Presence**: Nearly constant
+**Dynamic Volatility**: Frequent jumps from mid to high volume
+**Onset Frequency**: High
+**Onset Strength**: High
+**Phrase Variability**: Low
+**Frequency Occupancy**: Focused, mid–high
 
 ### 2. Harmonic Base
-- Definition: Core elements that provide tonal context to rest of the song
-- Examples: Baseline and chord tracks
-- Presence: Common, except for build-ups / lulls
-- Dynamic Volatility: Low to Medium 
-- Onset Frequency: Medium (usually once or twice per measure, unless its also a rhythmic element)
-- Onset Strength: Low to Medium
-- Phrase Variability: Low
-- Frequency Occupancy: Lows to Mids
+**Definition**: Core elements that provide tonal context to rest of the song
+**Examples**: Baseline and chord tracks
+**Presence**: Common, except for build-ups / lulls
+**Dynamic Volatility**: Low to Medium 
+**Onset Frequency**: Medium (usually once or twice per measure, unless its also a rhythmic element)
+**Onset Strength**: Low to Medium
+**Phrase Variability**: Low
+**Frequency Occupancy**: Lows to Mids
 
 ### 3. Harmonic Overlay
-- Definition: Expressive tonal elements that build off of the harmonic basis
-- Examples: leads, arps, accompaniment, melody / counter melodic tracks
-- Presence: Variable (may be omnipresent, or come and go)
-- Dynamic Volatility: Medium to High
-- Onset Frequency: Medium to High
-- Onset Strength: Medium to High
-- Phrase Variability: Variable
-- Frequency Occupancy: Mids to Highs
+**Definition**: Expressive tonal elements that build off of the harmonic basis
+**Examples**: leads, arps, accompaniment, melody / counter melodic tracks
+**Presence**: Variable (may be omnipresent, or come and go)
+**Dynamic Volatility**: Medium to High
+**Onset Frequency**: Medium to High
+**Onset Strength**: Medium to High
+**Phrase Variability**: Variable
+**Frequency Occupancy**: Mids to Highs
 
 ### 4. Rhythmic
-- Definition: Any element that drives the song's rhythm
-- Examples: Drum loops, percussion in general, tonal elements with a percussive edge, transition elements
-- Presence: Common, except for lulls 
-- Dynamic Volatility: Very High
-- Onset Frequency: Very High
-- Onset Strength: Very High
-- Phrase Variability: Low
-- Frequency Occupancy: Low - LowMids
+**Definition**: Any element that drives the song's rhythm
+**Examples**: Drum loops, percussion in general, tonal elements with a percussive edge, transition elements
+**Presence**: Common, except for lulls 
+**Dynamic Volatility**: Very High
+**Onset Frequency**: Very High
+**Onset Strength**: Very High
+**Phrase Variability**: Low
+**Frequency Occupancy**: Low **LowMids
 
 ### 5. Atmosphere & Texture
-- Definition: Adds space, depth, ambient texture
-- Examples: Anything ambient (pads, choir, reverb-y tracks), non-percussive SFX, drones
-- Presence: Variable (SFX are sparse, ambient tracks are more consistent)
-- Dynamic Volatility: Low
-- Onset Frequency: Low
-- Onset Strength: Low
-- Phrase Variability: N/A
-- Frequency Occupancy: Variable; typically Mid - Highs
+**Definition**: Adds space, depth, ambient texture
+**Examples**: Anything ambient (pads, choir, reverb-y tracks), non-percussive SFX, drones
+**Presence**: Variable (SFX are sparse, ambient tracks are more consistent)
+**Dynamic Volatility**: Low
+**Onset Frequency**: Low
+**Onset Strength**: Low
+**Phrase Variability**: N/A
+**Frequency Occupancy**: Variable; typically Mid **Highs
+
