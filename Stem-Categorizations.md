@@ -9,7 +9,9 @@ My hope is, with these categories in mind, VFX artists can create effects for sp
 _To define tracks, we will be using the following terms:_
 
 **Presence**: Does the track play consistently throughout the song?
+
 **Dynamic Volatility**: How frequently / much does the track volume change (within standard interval)
+
 **Onset Frequency**: How often does the instrument play new notes (within standard interval)
 
 **Onset Strength**: When a new note is played, how significant is the resulting change in volume?
