@@ -6,12 +6,10 @@ The goal of this document is to create categories for the tracks that make up a 
 My hope is, with these categories in mind, VFX artists can create effects for specific track types, with a better expectation of what the data for these tracks will look like. This will also give composers a better idea of how their songs will be processed, potentially providing direction to their composition process.
 
 ### Terms
-To define tracks, we will be using the following terms:
+_To define tracks, we will be using the following terms:_
 
 **Presence**: Does the track play consistently throughout the song?
-
 **Dynamic Volatility**: How frequently / much does the track volume change (within standard interval)
-
 **Onset Frequency**: How often does the instrument play new notes (within standard interval)
 
 **Onset Strength**: When a new note is played, how significant is the resulting change in volume?
