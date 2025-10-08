@@ -2,7 +2,7 @@ Audience: VFX artists & composers
 
 Within the Swell Engine, audio determines visuals. The point of this document is
 
-### How audio triggers visuals
+# How audio triggers visuals
 There are four main methods, detailed below.
 
 ## Chaining (continuous)
@@ -16,7 +16,7 @@ There are four main methods, detailed below.
 ## FMOD Timeline Triggers (discrete)
 
 
-### Available audio data
+# Available audio data
 This information can be used to dictate the behavior of triggers discussed above.
 
 ## Swell Data:
@@ -30,7 +30,7 @@ This information can be used to dictate the behavior of triggers discussed above
 ## Measure 
 
 
-### Complex Triggers:
+# Complex Triggers:
 - Triggers on beat, if volume > .5
 - Triggers on onset, if beat % 4 = 3
 - Chain, if volume > .5
