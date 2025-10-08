@@ -2,18 +2,18 @@ Audience: VFX artists & composers
 
 Within the Swell Engine, audio determines visuals. The point of this document is
 
-# How audio triggers visuals
+## How audio triggers visuals
 There are four main methods, detailed below.
 
-## Chaining (continuous)
+### Chaining (continuous)
 
-## Onset Triggers (discrete)
+### Onset Triggers (discrete)
 (NRT file vs hand-implemented)
 
-## Interval Triggers (discrete)
+### Interval Triggers (discrete)
 (beat, measure)
 
-## FMOD Timeline Triggers (discrete)
+### FMOD Timeline Triggers (discrete)
 
 
 # Available audio data
