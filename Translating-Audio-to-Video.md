@@ -2,7 +2,7 @@ Audience: VFX artists & composers
 
 Within the Swell Engine, audio determines visuals. The point of this document is
 
-## How audio triggers visuals
+# How audio triggers visuals
 There are four main methods, detailed below.
 
 ### Chaining (continuous)
