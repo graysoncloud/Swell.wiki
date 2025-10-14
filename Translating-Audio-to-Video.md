@@ -4,7 +4,7 @@ Audience: VFX artists & composers
 In the Swell Engine, we can think of audio as the input, and visuals as an output. To ensure that composers and artists understand how this translation occurs, the first section will lay out how visual changes are prompted, and the second section will lay out how visual changes are parameterized.
 
 ### Terms
-* **Audio Reactor**: In Swell, this class contains basic logic for communicating with and reacting to the Swell Manager. Any reactive element within Swell inherits this logic (is a child of this class).
+* **Audio Reactor**: A class, containing core logic for audio reactivity, from which all audio-reactive elements Swell derive
 * **Temporality**: Whether an event happens once (discrete) or constantly (continuous)
 
 # How does audio trigger visual changes?
