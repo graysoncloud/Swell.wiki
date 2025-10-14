@@ -6,6 +6,7 @@ In the Swell Engine, we can think of audio as the input, and visuals as an outpu
 ### Terms
 * **Audio Reactor**: A class, containing core logic for audio reactivity, from which all audio-reactive elements Swell derive
 * **Temporality**: Whether an event happens once (discrete) or constantly (continuous)
+* **Queue Tracks**: A track containing audio data that isn't present in the song, but which contains useful information for Swell
 
 # How does audio trigger visual changes?
 
@@ -15,22 +16,23 @@ Continuously updating the parameters of a visual element, based on some variable
 * Example: A cube that expands / contracts based on the volume of the song
 * Temporality: Continuous
 * Implementation: Audio Reactors pass a **swell float identifier** into the SwellManager, which returns a value, typically ran once per frame
+* Notes: Queue tracks are very useful here for custom behavior
 
 ### Onset Triggers
-Triggering a behavior, when the Swell manager detects that a note has been played (jump in volume)
+Triggered when the Swell manager detects that a note has been played (jump in volume)
 * Example: A volcano that spews lava particles for a few seconds, when the crash symbol plays
 * Temporality: Discrete
 * Implementation 1: Swell Manager uses **NRT Analysis File** to automatically determines onsets, based on a configurable settings file, and triggers function in configured Audio Reactors. Inconsistent for non-percussion.
 * Implementation 2: **Custom Implementation** in the Swell Manager. Not currently configured.
 
 ### Interval Triggers
-Triggering a behavior, when we reach a certain beat within a measure or measure within the song
+Triggered when we reach a certain beat within a measure or measure within the song
 * Example: A circle of lights, different ones are illuminated on each beat
 * Temporality: Discrete
 * Implementation: FMOD instance detects intervals, sends event to Swell Manager, which then triggers function in configured Audio Reactors. Partially implemented.
 
 ### FMOD Timeline Triggers
-Triggering a behavior, based on manual markers placed within the FMOD timeline (DAW-like)
+Triggered when Swell reaches a manually-placed marker within the FMOD timeline (DAW-like interface)
 * Example: Shift the lighting and colors of the video gradually when we hit a new song section w/ different vibe
 * Temporality: Discrete
 * Implementation: FMOD instance detects markers, sends event to Swell Manager, which then (not implemented) triggers function in configured Audio Reactors.
