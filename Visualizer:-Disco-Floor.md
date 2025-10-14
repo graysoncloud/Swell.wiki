@@ -6,7 +6,9 @@ A set of tiles (or any shape), which illuminates and changes colors based on aud
 
 See [mood board](https://docs.google.com/presentation/d/1dGf1SVGNNxo5IYpHPNqlf0g9ob0No8LceXBY2vLzARk/edit?usp=sharing): 
 
-## Technical Definition
+## Technical Information
+
+### Technical Definition
 * A 2D array of particles
 * Particle properties are modified each frame, as a function of:
     * The particle's position within the array
