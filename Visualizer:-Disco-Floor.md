@@ -4,7 +4,7 @@
 A set of tiles (or any shape), which illuminates and changes colors based on audio data. 
 * Should work as a standalone visualizer
 
-See [mood board](https://docs.google.com/presentation/d/1dGf1SVGNNxo5IYpHPNqlf0g9ob0No8LceXBY2vLzARk/edit?usp=sharing): 
+See [mood board](https://docs.google.com/presentation/d/1dGf1SVGNNxo5IYpHPNqlf0g9ob0No8LceXBY2vLzARk/edit?usp=sharing)
 
 ## Technical Details
 
