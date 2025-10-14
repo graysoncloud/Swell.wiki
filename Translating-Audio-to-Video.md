@@ -1,7 +1,7 @@
 Audience: VFX artists & composers
 
 ### Purpose
-In the Swell Engine, we can think of audio as the input, and visuals as an output. To ensure that composers and artists understand how this translation occurs, this first section will lay out how visual changes are initiated. The second section will lay out how to configure the actual behavior of these changes.
+In the Swell Engine, we can think of audio as the input, and visuals as an output. To ensure that composers and artists understand how this translation occurs, the first section will lay out how visual changes are prompted, and the second section will lay out how visual changes are parameterized.
 
 ### Terms
 * **Audio Reactor**: In Swell, this class contains basic logic for communicating with and reacting to the Swell Manager. Any reactive element within Swell inherits this logic (is a child of this class).
