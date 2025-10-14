@@ -13,6 +13,8 @@ See [mood board](https://docs.google.com/presentation/d/1dGf1SVGNNxo5IYpHPNqlf0g
 * Particle properties are modified each frame, as a function of:
     * The particle's position within the array
     * The value of any designated Swell floats
+    * The particle's previous value
+    * The particle's neighbor's previous value (nice to have)
     * Combination thereof
 * Modifiable particle properties:
     * Brightness (emissive strength)
