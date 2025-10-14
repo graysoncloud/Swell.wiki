@@ -14,7 +14,7 @@ In the Swell Engine, we can think of audio as the input, and visuals as an outpu
 Continuously updating the parameters of a visual element, based on some variable in the Swell Manager
 * Example: A cube that expands / contracts based on the volume of the song
 * Temporality: Continuous
-* Implementation: Audio Reactors pass a **swell float identifier** into the SwellManager, and use the outputted value to update some property each frame.
+* Implementation: Audio Reactors pass a **swell float identifier** into the SwellManager, which returns a value, typically ran once per frame
 
 ### Onset Triggers
 Triggering a behavior, when the Swell manager detects that a note has been played (jump in volume)
