@@ -10,7 +10,7 @@ In the Swell Engine, we can think of audio as the input, and visuals as an outpu
 # How does audio trigger visual changes?
 
 
-### Chaining (continuous)
+### Chaining
 Continuously updating the parameters of a visual element, based on some variable in the Swell Manager
 * Example: A cube that expands / contracts based on the volume of the song
 * Temporality: Continuous
