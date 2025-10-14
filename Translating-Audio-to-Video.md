@@ -7,6 +7,8 @@ In the Swell Engine, we can think of audio as the input, and visuals as an outpu
 * **Audio Reactor**: A class, containing core logic for audio reactivity, from which all audio-reactive elements Swell derive
 * **Temporality**: Whether an event happens once (discrete) or constantly (continuous)
 * **Queue Tracks**: A track containing audio data that isn't present in the song, but which contains useful information for Swell
+* **Swell Float**: Floats are numbers with decimal capability. The Swell Manager contains many different kinds of floats that can be used for the effects listed below
+* **Swell Float Identifier**: A small bundle of data the describes what float we're looking for, essential an "ID card" of what we're looking for
 
 # How does audio trigger visual changes?
 
@@ -16,7 +18,7 @@ Continuously updating the parameters of a visual element, based on some variable
 * Example: A cube that expands / contracts based on the volume of the song
 * Temporality: Continuous
 * Implementation: Audio Reactors pass a **swell float identifier** into the SwellManager, which returns a value, typically ran once per frame
-* Notes: Queue tracks are very useful here for custom behavior
+* Notes: **Queue tracks** are very useful here for custom behavior
 
 ### Onset Triggers
 Triggered when the Swell manager detects that a note has been played (jump in volume)
