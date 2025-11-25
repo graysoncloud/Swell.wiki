@@ -1,8 +1,7 @@
 ### Purpose
+Like any expressive tool, Swell excels in some areas and lags in others. For anyone creating a song that is intended to showcase the capabilities of Swell, or anyone just trying to play to its strengths, this document will outline.
 
 Audience: Swell song makers
-
-Like any expressive tool, Swell excels in some areas and lags in others. For anyone creating a song that is intended to showcase the capabilities of Swell, or anyone just trying to play to its strengths, this document will outline.
 
 # How does Swell process Audio?
 
