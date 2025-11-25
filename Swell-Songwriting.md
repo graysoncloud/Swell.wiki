@@ -5,7 +5,7 @@ Audience: Swell song makers
 
 # How does Swell process Audio?
 
-The Swell Engine makes music data accessible to Unreal Engine at runtime. To answer “how to make a good Swell song”, I think it makes sense to start with what kind of data we’re dealing with.
+The Swell Engine makes music data accessible to Unreal Engine at runtime. To answer “how to make a good Swell song”, I think it makes sense to start with what kind of data we’re dealing with. A comprehensive document on this subject can be found [here](https://github.com/graysoncloud/Swell/wiki/Translating-Audio-to-Video), but I've included a shorter introduction in this section as well.
 
 At any given point in a song, there are 3 broad categories of data we can access: Volume, Frequency Distribution, and Onsets. This data can be queried from ANY track given to Swell, including “ghost tracks” that contain relevant audio data but aren’t audible in the song itself. A quick breakdown of each category:
 
