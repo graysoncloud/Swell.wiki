@@ -7,11 +7,6 @@ Like any expressive tool, Swell excels in some areas and lags in others. For any
 ### Terms
 N/A
 
-### The "Golden Rule"
-
-This document is intended to offer firm guidelines for the initial ideation of your song, but as your song evolves, treat these guidelines more loosely so they don’t interfere with natural creativity.
-
-
 # How does Swell process Audio?
 
 The Swell Engine makes music data accessible to Unreal Engine at runtime. To answer “how to make a good Swell song”, I think it makes sense to start with what kind of data we’re dealing with.
@@ -37,7 +32,9 @@ Use ghost tracks instead; just take midi data and trigger a sine wave for cleane
 No in-engine examples to showcase atm. It’s pretty similar to volume but requires extra development to turn the “true/false” into interesting behavior
 Potential uses: every time the cello is plucked, draw a line between two stars like a constellation. Every time we hit the kick drum, quickly rotate the object 90 degrees 
 
-# What audio elements translate well?
+# What audio qualities does Swell like?
+
+_This section can offer firm guidelines for the initial ideation of your song, but as your song evolves, treat these guidelines more loosely so they don’t interfere with natural creativity._
 
 Now that you know what types of data there are, and how they work, we can rephrase the original question: What elements make up a song that, when processed, will yield usable and interesting audio data?
 
