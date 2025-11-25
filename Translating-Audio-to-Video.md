@@ -11,8 +11,7 @@ Audience: VFX artists & composers
 * **Swell Float**: Floats are numbers with decimal capability. The Swell Manager contains many different kinds of floats that can be used for the effects listed below
 * **Swell Float Identifier**: A small bundle of data the describes what float we're looking for, essential an "ID card" of what we're looking for
 
-# How does audio trigger visual changes?
-
+# Audio-Visualization Methods
 
 ### Chaining
 Continuously updating the parameters of a visual element, based on some variable in the Swell Manager
