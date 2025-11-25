@@ -11,23 +11,23 @@ The Swell Engine makes music data accessible to Unreal Engine at runtime. To ans
 At any given point in a song, there are 3 broad categories of data we can access: Volume, Frequency Distribution, and Onsets. This data can be queried from ANY track given to Swell, including “ghost tracks” that contain relevant audio data but aren’t audible in the song itself. A quick breakdown of each category:
 
 ### Volume
-Processed as a scalar (value from 0 to 1)
-Typically the cleanest / most accessible data for any given track
-Example: [Particle Demo 1 Fall 2025](https://drive.google.com/file/d/1Abk55wlpa-uICO3hKclZHdsYVsabvEvf/view?usp=drive_link)
-Potential uses: scale size of object, pulse color throughout a particle system, pulse fish-eye effect, anything else that you can think of that involves “pulsing”
+* Processed as a scalar (value from 0 to 1)
+* Typically the cleanest / most accessible data for any given track
+* Example: [Particle Demo 1 Fall 2025](https://drive.google.com/file/d/1Abk55wlpa-uICO3hKclZHdsYVsabvEvf/view?usp=drive_link)
+* Potential uses: scale size of object, pulse color throughout a particle system, pulse fish-eye effect, anything else that you can think of that involves “pulsing”
 
 ### Frequency Distribution
-Relative volume of 48 different frequency bands (0-10hz, 10-30hz, …5000-6000hz, etc.)
-This array can be reduced or even turned into a single value, if we only care about a specific frequency range
-Example: [Particle Demo 2 Fall 2025](https://drive.google.com/file/d/1p2r7moeMK-R49M0E2oHFqjWctDhmhPYF/view?usp=drive_link)			
-Potential uses: particle system imitating the waveform, group of objects each of which pulses based on its assigned frequency range, individual object that pulses based on a specific frequency band rather than wholesale volume
+* Relative volume of 48 different frequency bands (0-10hz, 10-30hz, …5000-6000hz, etc.)
+* This array can be reduced or even turned into a single value, if we only care about a specific frequency range
+* Example: [Particle Demo 2 Fall 2025](https://drive.google.com/file/d/1p2r7moeMK-R49M0E2oHFqjWctDhmhPYF/view?usp=drive_link)			
+* Potential uses: particle system imitating the waveform, group of objects each of which pulses based on its assigned frequency range, individual object that pulses based on a specific frequency band rather than wholesale volume
 
 ### Onsets
-Detects when a note is played; true only on the frame when significant raise in volume is detected
-NOTE: typically malfunctions on raw tracks
-Use ghost tracks instead; just take midi data and trigger a sine wave for cleanest results
-No in-engine examples to showcase atm. It’s pretty similar to volume but requires extra development to turn the “true/false” into interesting behavior
-Potential uses: every time the cello is plucked, draw a line between two stars like a constellation. Every time we hit the kick drum, quickly rotate the object 90 degrees 
+* Detects when a note is played; true only on the frame when significant raise in volume is detected
+  * NOTE: typically malfunctions on raw tracks, unless they're percussive in nature
+* Use ghost tracks instead; just take midi data and trigger a sine wave for cleanest results
+* No in-engine examples to showcase atm. It’s pretty similar to volume but requires extra development to turn the “true/false” into interesting behavior
+* Potential uses: every time the cello is plucked, draw a line between two stars like a constellation. Every time we hit the kick drum, quickly rotate * the object 90 degrees 
 
 # What audio qualities does Swell like?
 
@@ -38,14 +38,14 @@ Now that you know what types of data there are, and how they work, we can rephra
 QUICK NOTE: Making a song that you’re excited about and proud of is MUCH more important than fitting within these guidelines. My hope is that these ideas will provide good starting points when you’re planning and considering next steps, rather than present hoops to jump through.
 
 ### A central motif / ostinato
-I.E. Any repeating element that serves as the foundation for the song
-Rationale: A central musical idea allows me to focus on a single visualization element that everything else revolves around
-Examples:
-[Joe Garston - Made 4 U (Official Video)](https://www.youtube.com/watch?v=xI5qoSG-MCI) The wobbly BA-BA synth that develops into the rhythmic / melodic synth is great. Super simple, catchy, enough development to keep it interesting, occupies a wide frequency range.
-[deadmau5 feat. Chris James - The Veldt](https://www.youtube.com/watch?v=uiUAq4aVTjY) The repeating synth line is perfect. Feels complete on its own, but the other elements develop on top of it. My only note would be to use a synth that has a bit more character; something that evokes a more specific emotion
-[Mk.gee - Untitled (Audio)](https://www.youtube.com/watch?v=wC-6a1CBE4M) Great for most of the previous reasons. This song is one of the best all-around examples of a good Swell song
-Extra notes:
-Bonus points for any of the following: simple, ear-wormy, has variations, occupies broad full frequency range 
+* I.E. Any repeating element that serves as the foundation for the song
+* Rationale: A central musical idea allows me to focus on a single visualization element that everything else revolves around
+* Examples:
+  * [Joe Garston - Made 4 U (Official Video)](https://www.youtube.com/watch?v=xI5qoSG-MCI) The wobbly BA-BA synth that develops into the rhythmic / melodic synth is great. Super simple, catchy, enough development to keep it interesting, occupies a wide frequency range.
+  * [deadmau5 feat. Chris James - The Veldt](https://www.youtube.com/watch?v=uiUAq4aVTjY) The repeating synth line is perfect. Feels complete on its own, but the other elements develop on top of it. My only note would be to use a synth that has a bit more character; something that evokes a more specific emotion
+  * [Mk.gee - Untitled (Audio)](https://www.youtube.com/watch?v=wC-6a1CBE4M) Great for most of the previous reasons. This song is one of the best all-around examples of a good Swell song
+* Extra notes:
+  * Bonus points for any of the following: simple, ear-wormy, has variations, occupies broad full frequency range 
 
 ### Some supporting tracks with high dynamic volatility
 I.E. 2 - 3 core tracks that frequently oscillate between loud and quiet, that flesh out the rest of the core idea
