@@ -58,9 +58,9 @@ This should be satisfactory for many visual effects, but there's one last step t
 
 # Swell Modules
 
-**Swell Modules** are a type of data structure that are responsible for managing custom variables for an individual song. For any given UE5 "level", there is exactly one song, and one module for that song.
+**Swell Modules** are a type of data structure that are responsible for managing custom variables for an individual song. They allow us to turn the simple data mentioned above into complex forms. 
 
-Modules are mostly blank blueprints since they are designed to be configured. The core functionality they share is that, each frame, the Swell Manager will call an "update"-style function within the module, which will run any calculations you've configured and add those variables to the Swell Manager's custom variable array.
+For any given UE5 "level", there is exactly one song, and one module for that song. Modules are mostly blank blueprints since they are designed to be configured. The core functionality they share is that, each frame, the Swell Manager will call an "update"-style function within the module, which will run any calculations you've configured and add those variables to the Swell Manager's custom variable array.
 
 Given the potential commonalities between different modules for different songs, it is highly recommended to write reusable functions within a blueprint function library. A folder containing these is stored in the base "Blueprints" directory.
 
