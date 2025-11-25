@@ -40,7 +40,7 @@ Triggered when Swell reaches a manually-placed marker within the FMOD timeline (
 * Implementation: FMOD instance detects markers, sends event to Swell Manager, which then (not implemented) triggers function in configured Audio Reactors.
 * Notes: Usually aim to have, at most, 1 - 3 of these in a song. Save for bigger moments and section transitions
 
-# How do we configure the behavior of the methods above?
+# Configuring Visualization
 
 ### Raw Data Types
 The four types of data we directly access from the Swell Manager (from an Audio Reactor) are:
