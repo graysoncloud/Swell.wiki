@@ -4,7 +4,7 @@ In the Swell Engine, we can think of audio as the input, and visuals as an outpu
 
 Audience: VFX artists & composers
 
-### Terms
+# Terms
 * **Audio Reactor**: A class, containing core logic for audio reactivity, from which all audio-reactive elements Swell derive
 * **Temporality**: Whether an event happens once (discrete) or constantly (continuous)
 * **Queue Tracks**: A track containing audio data that isn't present in the song, but which contains useful information for Swell
