@@ -4,9 +4,6 @@ Audience: Swell song makers
 
 Like any expressive tool, Swell excels in some areas and lags in others. For anyone creating a song that is intended to showcase the capabilities of Swell, or anyone just trying to play to its strengths, this document will outline.
 
-### Terms
-N/A
-
 # How does Swell process Audio?
 
 The Swell Engine makes music data accessible to Unreal Engine at runtime. To answer “how to make a good Swell song”, I think it makes sense to start with what kind of data we’re dealing with.
